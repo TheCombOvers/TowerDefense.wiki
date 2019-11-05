@@ -6,14 +6,14 @@ Our game will be a tower defense game. The player's objective is to destroy the 
 ## Details
 * At the title screen the player will choose their difficulty and what map they wish to play on
 * Any difficulty and map can be accessed from the start
-* Difficulty will determine the number of units being send down the path
+* Difficulty will determine the number of waves required to win the game
 * Once the game begins the player places their initial towers
 * After the player is satisfied with their placement they can start the first wave of enemies
 * The player will earn points and cash upon destroying enemies 
 * The player will buy bigger and better towers with the cash earned from destroying the enemies
 * After the end of each wave the player will have a "rest" period between waves to strategize and place towers, this will be around a minute
 * The player can also place towers during the rounds
-* Depending on the difficulty the player will win the game at a certain wave 
+* After the player has won they may continue playing in a endless mode, earning more and more points
 * There will be a high score board in the title menu showing the highest scores earned for each map
 
 Concept Screen
