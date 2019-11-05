@@ -1,1 +1,3 @@
-Welcome to the TowweDefense wiki!
+Welcome to the TowerDefense wiki!
+
+Game Proposal
