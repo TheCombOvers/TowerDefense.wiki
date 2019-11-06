@@ -18,8 +18,8 @@ Our game will be a tower defense game. The player's objective is to destroy the 
 
 Concept Screen
 
-`p<-rotate.image(https://github.com/TheCombOvers/TowerDefense/blob/master/IMG_3369.jpg, angle = 90, compress=NULL)`
-![](p)
+![](https://github.com/TheCombOvers/TowerDefense/blob/master/IMG_3369.jpg, angle = 90, compress=NULL)
+
 
 Development Levels
 
