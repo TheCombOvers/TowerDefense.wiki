@@ -1,4 +1,4 @@
-###    Date   |  Time Spent  |  What was done
+### Date        |        Time Spent        |  What was done
   
 11/5/2019   50 minutes    Foundation work for getting the project started
 
