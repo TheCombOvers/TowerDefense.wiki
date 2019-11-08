@@ -52,20 +52,32 @@ This is where we will have artwork that we will use in the game.
 
 ### Turrets
 Machine gun turret
+
 Flak turret
+
 Mortar turret
+
 Stun turret
+
 Laser turret
+
 Tesla turret
 
 ### Enemies
 Basic ground infantry
+
 Advanced ground infantry
+
 Basic ground vehicle
+
 Advanced ground vehicle
+
 Basic aircraft
+
 Advanced aircraft
+
 Ground boss
+
 Air boss
 ## Sound Effects and Background music
 
