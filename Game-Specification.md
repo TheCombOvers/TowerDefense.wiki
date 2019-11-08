@@ -49,7 +49,8 @@ If “Cheat” mode is enabled the player will start off with $999,999 and the p
 The enemy will follow a set path along the map. The turrets will automatically rotate to an enemy within its attack radius and attack the enemy furthest along the path. For example, if two enemies (A&B) are within a turret’s attack radius and enemy A is 50% complete with the path while the enemy B is only 10% complete with the path, then the turret will target enemy A until it is out of range. Once enemy A is out of range, the turret will target enemy B if it’s still in range. ##
 ## Artwork
 This is where we will have artwork that we will use in the game.
-Turrets
+
+### Turrets
 Machine gun turret
 Flak turret
 Mortar turret
@@ -57,7 +58,7 @@ Stun turret
 Laser turret
 Tesla turret
 
-Enemies
+### Enemies
 Basic ground infantry
 Advanced ground infantry
 Basic ground vehicle
