@@ -12,6 +12,7 @@ Our game will be a tower defense game. The player's objective is to destroy the 
 * The player will earn points and cash upon destroying enemies 
 * The player will buy bigger and better towers with the cash earned from destroying the enemies
 * After the end of each wave the player will have a "rest" period between waves to strategize and place towers, this will be around a minute
+* The player may begin the next round before the rest period ends by clicking the start wave button
 * The player can also place towers during the rounds
 * After the player has won they may continue playing in an endless mode, earning more and more points
 * There will be a high scoreboard in the title menu showing the highest scores earned for each map
