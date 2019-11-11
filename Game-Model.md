@@ -1,2 +1,2 @@
 # Class Diagram
-![](TowerDefenseLibrary/ClassDiagram.cd)
+![](https://github.com/TheCombOvers/TowerDefense/blob/master/TowerDefenseLibrary/ClassDiagram.cd)
