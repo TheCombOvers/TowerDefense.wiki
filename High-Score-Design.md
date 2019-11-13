@@ -1,1 +1,1 @@
-![](https://github.com/TheCombOvers/TowerDefense/highscore1.jpg)
+![](https://github.com/TheCombOvers/TowerDefense/highscore1.jpeg)
