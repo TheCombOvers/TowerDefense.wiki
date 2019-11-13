@@ -8,21 +8,32 @@
 | About Screen | Not started | Required | Micah |
 | Currency | Not Started  | Required | Alex |
 | Placing Turrets | Not started | Required | Alex |
-| Main Menu | Not started | Required | Micah |
 | Create Sprites | In Progress | Required | Kevin |
-| Cheat Mode | Not started | Required | Alex |
+| Cheat Mode | Not started | Required | Levi |
 | Scoring/High Scores | Not Started | Required | Kevin | 
-| Load/Save | Not Started | Required | Levi |  
+| Load/Save | Not Started | Required | Levi | 
+ 
 ## Beta
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Enemies | Not Started | Required | Alex/Kevin |
-| Turrets Firing | Not Started | Required | Levi/Micah | 
+| Waves | Not Started | Optional | Alex |
+| Enemies | Not Started | Required | Kevin |
+| Turrets Firing | Not Started | Required | Levi | 
+| Sound Effects| Not Started | Optional | Micah |
+
 ## Release Candidate
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Mobile Version | Not Started | Optional | All |
-| Waves | Not Started | Optional |  |  
+| Mobile Version | Not Started | Optional | Micah/All |
+| Time Speed Up | Not Started | Optional | Kevin |  
+| Difficulty | Not Started | Optional | Levi |
+
+## Bonus Goals
+| Feature | Status | Type | Team Member |
+|---|---|---|---|
+| Tower Upgrades | Not Started | Optional | Kevin?Levi |
+| Special Abilities | Not Started | Optional | Alex/Micah |
+
 ## Key Responsibilities
 | Team Member | Key Responsibility |
 |---|---|
