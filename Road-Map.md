@@ -16,15 +16,13 @@
 ## Beta
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Enemies | Not Started | Required | Alex/Micah |
-| Waves | Not Started | Required | Alex/Micah |
-| Turrets Firing | Not Started | Required | Alex/Micah  | 
-| |||
+| Enemies | Not Started | Required | Alex/Kevin |
+| Turrets Firing | Not Started | Required | Levi/Micah | 
 ## Release Candidate
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Mobile Version | Not Started | All |
-|  |  |  |  
+| Mobile Version | Not Started | Optional | All |
+| Waves | Not Started | Optional |  |  
 ## Key Responsibilities
 | Team Member | Key Responsibility |
 |---|---|
