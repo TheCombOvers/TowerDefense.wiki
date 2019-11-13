@@ -1,6 +1,7 @@
 # Road Map
 
 ## Alpha 
+Due Date: 11/22/19
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Main Menu | Not started | Required | Micah |
@@ -14,19 +15,21 @@
 | Load/Save | Not Started | Required | Levi | 
  
 ## Beta
+Due Date: 12/06/19
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Waves | Not Started | Optional | Alex |
 | Enemies | Not Started | Required | Kevin |
 | Turrets Firing | Not Started | Required | Levi | 
-| Sound Effects| Not Started | Optional | Micah |
+| Difficulty lvls | Not Started | Optional | Micah |
 
 ## Release Candidate
+Due Date: 12/09/19
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Mobile Version | Not Started | Optional | Micah/All |
+| Mobile Version | Not Started | Optional | All |
 | Time Speed Up | Not Started | Optional | Kevin |  
-| Difficulty | Not Started | Optional | Levi |
+| Sound Effects| Not Started | Optional | Micah |
 
 ## Bonus Goals
 | Feature | Status | Type | Team Member |
