@@ -1,7 +1,6 @@
 # Road Map
-
-## Alpha 
 Due Date: 11/22/19
+## Alpha 
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Main Menu | Not started | Required | Micah |
@@ -13,9 +12,9 @@ Due Date: 11/22/19
 | Cheat Mode | Not started | Required | Levi |
 | Scoring/High Scores | Not Started | Required | Kevin | 
 | Load/Save | Not Started | Required | Levi | 
- 
+
+Due Date: 12/06/19 
 ## Beta
-Due Date: 12/06/19
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Waves | Not Started | Optional | Alex |
@@ -23,8 +22,8 @@ Due Date: 12/06/19
 | Turrets Firing | Not Started | Required | Levi | 
 | Difficulty lvls | Not Started | Optional | Micah |
 
-## Release Candidate
 Due Date: 12/09/19
+## Release Candidate
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Mobile Version | Not Started | Optional | All |
