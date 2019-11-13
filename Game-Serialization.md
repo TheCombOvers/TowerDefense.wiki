@@ -13,9 +13,10 @@ The file for storing the level information will have each of these types of info
 * With their type (TYPE), x grid coordinates, (XGRIDPOS), y grid coordinates (YGRIDPOS)
 * 
 The generic example is as follows:
+
 NG	; int, int, int, int, int, int, string 
-	MAPID,WAVENUM,WAVEPROG,SCORE,MONEY,WAVETOT, ISWAVEOVER	
-; Second line will always have this information and be one line
+	MAPID,WAVENUM,WAVEPROG,SCORE,MONEY,WAVETOT,ISWAVEOVER	
+        ; Second line will always have this information and be one line
 	ENEMIES                 ; third line will always be ENEMIES if there are any	
 	; string, int, int, int	
 	TYPE,XPOS,YPOS, HEALTH	; Next line will always be the beginning of the enemies when there are enemies
