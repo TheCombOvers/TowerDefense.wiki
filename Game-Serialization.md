@@ -3,7 +3,7 @@ The file for storing the level information will have each of these types of info
 * The map ID for the map that they were playing on (MAPID)
 * What wave they were on (WAVENUM)
 * If that wave was in progress or about to start (ISWAVEOVER)
-* How many Waves are required to win (WAVTOT)//
+* How many Waves are required to win/difficulty (WAVTOT)
 * How many enemies are left (WAVEPROG)
 * The players current score and money (SCORE, MONEY)
 * The enemies currently spawned in the game (The entries between ENEMIES and TURRETS)
