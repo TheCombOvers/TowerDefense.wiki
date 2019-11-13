@@ -12,33 +12,7 @@ The file for storing the level information will have each of these types of info
 * If there are no turrets then TURRETS and the that section will be omited
 * With their type (TYPE), x grid coordinates, (XGRIDPOS), y grid coordinates (YGRIDPOS)
 * 
-The generic example is as follows:
+The generic example and a regular example is as follows:
+![](https://github.com/TheCombOvers/TowerDefense/blob/master/exampleSave.png)
 
-NG	; int, int, int, int, int, int, string 
-	MAPID,WAVENUM,WAVEPROG,SCORE,MONEY,WAVETOT,ISWAVEOVER	
-        ; Second line will always have this information and be one line
-	ENEMIES                 ; third line will always be ENEMIES if there are any	
-	; string, int, int, int	
-	TYPE,XPOS,YPOS, HEALTH	; Next line will always be the beginning of the enemies when there are enemies
-	TYPE,XPOS,YPOS, HEALTH					
-	TYPE,XPOS,YPOS, HEALTH					
-	TYPE,XPOS,YPOS, HEALTH
-	TURRETS                 ; Then The next line will be Turrets
-	; string, int, int      ; If there are no turrets it will be END
-	TYPE,XGRIDPOS,YGRIDPOS 	
-	TYPE,XGRIDPOS,YGRIDPOS	
-	TYPE,XGRIDPOS,YGRIDPOS
-	TYPE,XGRIDPOS,YGRIDPOS
-END
-Example:
-NG	
-	1,5,3,700,200,20,false						
-	ENEMIES						
-	infantry,2,4,13						
-	vehicle,6,2,13														
-	TURRETS
-	mortar,2,3	
-	stun,7,5	
-	tesla,3,5
-END
 	
