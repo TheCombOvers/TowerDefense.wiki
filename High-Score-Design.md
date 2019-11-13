@@ -1,1 +1,1 @@
-files/highscorepictures.md`
+files/https://github.com/TheCombOvers/TowerDefense/blob/master/highscorepictures.md`
