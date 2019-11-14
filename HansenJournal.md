@@ -5,4 +5,4 @@
 |11/8/2019 | 50 minutes | Detailed Specifications for game |
 |11/11/2019| 50 minutes | Worked more on Specifications |
 |11/12/2019| 50 minutes | Worked on High Scores Section |
-|11/13/2019| 3 hours 12 minutes | Worked on High Scores Section |
+|11/13/2019| 3.12 hours | Worked on High Scores Section |
