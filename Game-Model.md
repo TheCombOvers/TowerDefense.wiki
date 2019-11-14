@@ -3,7 +3,7 @@
 ![](https://bju-my.sharepoint.com/personal/ayerk481_students_bju_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fayerk481%5Fstudents%5Fbju%5Fedu%2FDocuments%2FIMG%5F3374%2Ejpg&parent=%2Fpersonal%2Fayerk481%5Fstudents%5Fbju%5Fedu%2FDocuments)
 
 ## Game
-Overseer of the game model. It holds the key variables and methods that are essential to the game.
+Overseer of the game model. It holds the key variables and methods that are essential to the game. <br>
 int waveTotal; // number of waves required to win the game
 int currentWave; // wave player is currently on
 bool isWaveOver; // indicates if a wave has been disabled
