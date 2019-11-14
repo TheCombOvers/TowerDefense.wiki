@@ -4,36 +4,36 @@
 
 ## Game
 Overseer of the game model. It holds the key variables and methods that are essential to the game. <br>
-int waveTotal; // number of waves required to win the game
-int currentWave; // wave player is currently on
-bool isWaveOver; // indicates if a wave has been disabled
-int waveProgress; // number of enemies left in the wave
-int money; // amount of money player has
-int score; // points awarded to player
-Map map; // the map that the player selected from the menu screen
-List<Timer> gameTimers; // all the timers in the model
-List<Turret> currentTurrets; // list of turrets currently on the screen
-Timer nextWaveTimer; // timer to start the next wave
-Spawner spawner; // a class that spawns enemies
-
-LoadGame() // loads the game to the saved state
-NewGame() // creates a new game
-NextWave() // tells the spawner to spawn the next wave
-Pause() // stops all timers running in the game
-SaveGame() // saves the state of the game
+int waveTotal; // number of waves required to win the game <br>
+int currentWave; // wave player is currently on <br>
+bool isWaveOver; // indicates if a wave has been disabled <br>
+int waveProgress; // number of enemies left in the wave <br>
+int money; // amount of money player has <br>
+int score; // points awarded to player <br>
+Map map; // the map that the player selected from the menu screen <br>
+List<Timer> gameTimers; // all the timers in the model <br>
+List<Turret> currentTurrets; // list of turrets currently on the screen <br>
+Timer nextWaveTimer; // timer to start the next wave <br>
+Spawner spawner; // a class that spawns enemies <br>
+ <br>
+LoadGame() // loads the game to the saved state <br>
+NewGame() // creates a new game <br>
+NextWave() // tells the spawner to spawn the next wave <br>
+Pause() // stops all timers running in the game <br>
+SaveGame() // saves the state of the game <br>
 
 ## Spawner
-Handles the spawning of enemy waves.
-List<Enemy> enemies // list of the enemies on screen
-Timer spawnRate // spawns an enemy every tick
+Handles the spawning of enemy waves. <br>
+List<Enemy> enemies // list of the enemies on screen <br>
+Timer spawnRate // spawns an enemy every tick <br>
 
-Spawn() // spawns an enemy
+Spawn() // spawns an enemy <br>
 
 ## Map
 It contains the data for the map.
-Image map; // the image of the specified map
-List<int[]> Coords; // x and y coords of turns in the path
-public int mapID; // 
+Image map; // the image of the specified map <br>
+List<int[]> Coords; // x and y coords of turns in the path <br>
+public int mapID; //  <br>
 
 ## Turret
 Abstract Parent class that contains the core methods and variables for the turrets.
