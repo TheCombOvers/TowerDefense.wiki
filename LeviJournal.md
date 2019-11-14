@@ -5,4 +5,4 @@
 | 11/08/19 | Worked on game design and specs | 1 |
 | 11/11/19 | Worked on Game Serialization Design and made recommendations on Game Model and High Scores | 1 |
 | 11/12/19 | Worked on Game Serialization Design | 4 |
-| 11/13/19 | Finished up Game Serialization Design and Wrote Road Map | 2.5 |
+| 11/13/19 | Finished up Game Serialization Design and Wrote Road Map | 3 |
