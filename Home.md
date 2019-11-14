@@ -5,6 +5,6 @@
 * [Game Specification](https://github.com/TheCombOvers/TowerDefense/wiki/Game-Specification)
 * [Road Map](https://github.com/TheCombOvers/TowerDefense/wiki/Road-Map)
 # Logs
-[Yerkes Journal](https://github.com/TheCombOvers/TowerDefense/wiki/YerkesJournal)
-[Hanson Journal](https://github.com/TheCombOvers/TowerDefense/wiki/HansenJournal)
-[Douglas Journal](https://github.com/TheCombOvers/TowerDefense/wiki/LeviJournal)
+* [Yerkes Journal](https://github.com/TheCombOvers/TowerDefense/wiki/YerkesJournal)
+* [Hanson Journal](https://github.com/TheCombOvers/TowerDefense/wiki/HansenJournal)
+* [Douglas Journal](https://github.com/TheCombOvers/TowerDefense/wiki/LeviJournal)
