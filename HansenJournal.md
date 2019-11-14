@@ -1,6 +1,8 @@
 | Date | Time Spent | Work Accomplished |
 |----------|------------|-----------------------------------------------------|
 |11/5/2019 | 90 minutes | Decision for game to make, Foundation setup for game|
-|11/6/2019 | 50 minutes | Presentation for game ideas|
-|11/8/2019 | 50 minutes | Detailed Specifications for game|
-|11/11/2019| 50 minutes | |
+|11/6/2019 | 50 minutes | Presentation for game ideas |
+|11/8/2019 | 50 minutes | Detailed Specifications for game |
+|11/11/2019| 50 minutes | Worked more on Specifications |
+|11/12/2019| 50 minutes | Worked on High Scores Section |
+|11/13/2019| 3 hours 12 minutes | Worked on High Scores Section |
