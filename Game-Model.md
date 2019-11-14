@@ -36,13 +36,13 @@ Turret subclass that can only attack "ground" enemies. It can damage multiple en
 Abstract Parent class that contains the core methods and variables for the enemies.
 
 ## Aircraft
-description
+An Enemy subclass for "air" units. These, when spawned, follow the overall path direction and move across or down the screen. It can be "basic" or "advanced".
 
 ## Boss
-description
+An Enemy subclass for "boss" units. It can be of type "air" or "ground" and follow the path accordingly.
 
 ## Infantry
-description
+An Enemy subclass for "ground" units. These, when spawned, follow the path and move along the map. It can be "basic" or "advanced".
 
 ## Vehicle
-description
+An Enemy subclass for "ground" units. These, when spawned, follow the path and move along the map. It can be "basic" or "advanced".
