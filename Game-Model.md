@@ -1,6 +1,6 @@
 # Class Diagram
 
-![](https://bju-my.sharepoint.com/personal/ayerk481_students_bju_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fayerk481%5Fstudents%5Fbju%5Fedu%2FDocuments%2FIMG%5F3374%2Ejpg&parent=%2Fpersonal%2Fayerk481%5Fstudents%5Fbju%5Fedu%2FDocuments)
+![](https://github.com/TheCombOvers/TowerDefense/blob/master/IMG_3374.jpg)
 
 ## Game
 Overseer of the game model. It holds the key variables and methods that are essential to the game. <br>
