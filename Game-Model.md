@@ -36,61 +36,84 @@ List<int[]> Coords; // x and y coords of turns in the path <br>
 public int mapID; //  <br>
 
 ## Turret
-Abstract Parent class that contains the core methods and variables for the turrets.
+Abstract Parent class that contains the core methods and variables for the turrets. <br>
+Image image; //  <br>
+int cost; //  <br>
+double damage; //  <br>
+string type; //  <br>
+Timer fireRate; //  <br>
+int xPos; //  <br>
+int yPos; //  <br>
+
+abstract Initialize() //  <br>
+Attack(Enemy e) //  <br>
+DetectEnemy(List<Enemy> enemies) //  <br>
 
 ## Flak
-Turret subclass that can only attack "air" enemies.
+Turret subclass that can only attack "air" enemies. //  <br>
+  <br>
+Initialize() // sets the values of the turret
 
 ## Laser
-Turret subclass that can attack "air" and "ground" enemies.
+Turret subclass that can attack "air" and "ground" enemies. //  <br>
+  <br>
+Initialize() // sets the values of the turret
 
 ## MachineGun
-Turret subclass that can only attack "ground" enemies.
+Turret subclass that can only attack "ground" enemies. //  <br>
+  <br>
+Initialize() // sets the values of the turret
 
 ## Mortar
-Turret subclass that can only attack "ground" enemies. Does "splash" damage.
+Turret subclass that can only attack "ground" enemies. Does "splash" damage. //  <br>
+  <br>
+Initialize() // sets the values of the turret
 
 ## Stun
-Turret subclass that can attack "air" and "ground" enemies. Does the "stun" effect.
+Turret subclass that can attack "air" and "ground" enemies. Does the "stun" effect. //  <br>
+  <br>
+Initialize() // sets the values of the turret
 
 ## Tesla
-Turret subclass that can only attack "ground" enemies. It can damage multiple enemies at once.
+Turret subclass that can only attack "ground" enemies. It can damage multiple enemies at once. //  <br>
+  <br>
+Initialize() // sets the values of the turret
 
 ## Enemy
-Abstract Parent class that contains the core methods and variables for the enemies.
-Image image;
-int rewardMoney;
-int rewardScore;
-double health;
-double speed;
-string type;
-double pathProgress;
-double posX;
-double posY;
-Timer updatePosTimer;
+Abstract Parent class that contains the core methods and variables for the enemies. //  <br>
+Image image; //  <br>
+int rewardMoney; //  <br>
+int rewardScore; //  <br>
+double health; //  <br>
+double speed; //  <br>
+string type; //  <br>
+double pathProgress; //  <br>
+double posX; //  <br>
+double posY; //  <br>
+Timer updatePosTimer; //  <br>
 
-abstract Initialize() // sets the values of the enemy
-UpdatePos()
-CheckCoords(List<int[]> path)
-Pause(Timer timer)
-TakeDamage(double amt)
+abstract Initialize() // sets the values of the enemy <br>
+UpdatePos() //  <br>
+CheckCoords(List<int[]> path) //  <br>
+Pause(Timer timer) //  <br>
+TakeDamage(double amt) //  <br>
 
 ## Aircraft
 An Enemy subclass for "air" units. These, when spawned, follow the overall path direction and move across or down the screen. It can be "basic" or "advanced".
-
+  <br>
 Initialize() // sets the values of the enemy
 
 ## Boss
 An Enemy subclass for "boss" units. It can be of type "air" or "ground" and follow the path accordingly.
-
+  <br>
 Initialize() // sets the values of the enemy
 
 ## Infantry
 An Enemy subclass for "ground" units. These, when spawned, follow the path and move along the map. It can be "basic" or "advanced".
-
+  <br>
 Initialize() // sets the values of the enemy
 
 ## Vehicle
 An Enemy subclass for "ground" units. These, when spawned, follow the path and move along the map. It can be "basic" or "advanced".
-
+  <br>
 Initialize() // sets the values of the enemy
