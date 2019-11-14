@@ -9,4 +9,4 @@
 |November 10, 2019 | Worked on Game Model. | 1.5 |
 |November 11, 2019 | Worked on Game Model. | 1 |
 |November 12, 2019 | Worked on Game Model. | .5 |
-|November 13, 2019 | Worked on Game Model wiki page. | 3.5 |
+|November 13, 2019 | Worked on Game Model wiki page. | 2.5 |
