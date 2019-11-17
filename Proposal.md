@@ -24,8 +24,8 @@ Concept Screen
 
 Development Levels
 
-* Level C - Title Screen, About Screen, Help Screen, Adding Gameplay and controls, Adding Currency, Adding Scoring, Adding Game Save/Load, Adding Cheat Mode, Adding Difficulty
+* Level C - Title Screen, About Screen, Help Screen, Adding Gameplay and controls, Adding Currency, Adding Scoring, Adding Game Save/Load, Adding Cheat Mode, Adding Difficulty, Only One Wave
 * Level B - Adding Real Time Play
-* Level A - Adding Time Speed Up, Adding Waves, Implement Mobile
+* Level A - Adding Time Speed Up, Adding Multiple Waves of Different Types of Units, Implement Mobile
 * Bonus - Adding Tower Upgrades, Adding Special Abilities
 
