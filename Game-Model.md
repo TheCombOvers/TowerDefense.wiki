@@ -11,7 +11,7 @@ int waveProgress; // number of enemies left in the wave <br>
 int money; // amount of money player has <br>
 int score; // points awarded to player <br>
 Map map; // the map that the player selected from the menu screen <br>
-List<Timer> gameTimers; // all the timers in the model <br>
+Timer gameTimer; // all the timers in the model <br>
 List<Turret> currentTurrets; // list of turrets currently on the screen <br>
 Timer nextWaveTimer; // timer to start the next wave <br>
 Spawner spawner; // a class that spawns enemies <br>
@@ -25,7 +25,7 @@ SaveGame() // saves the state of the game <br>
 ## Spawner
 Handles the spawning of enemy waves. <br>
 List<Enemy> enemies // list of the enemies on screen <br>
-Timer spawnRate // spawns an enemy every tick <br>
+double spawnRate // spawns an enemy every tick <br>
 
 Spawn() // spawns an enemy <br>
 
@@ -41,7 +41,7 @@ Image image; //  <br>
 int cost; //  <br>
 double damage; //  <br>
 string type; //  <br>
-Timer fireRate; //  <br>
+double fireRate; //  <br>
 int xPos; //  <br>
 int yPos; //  <br>
 
@@ -90,12 +90,11 @@ string type; //  <br>
 double pathProgress; //  <br>
 double posX; //  <br>
 double posY; //  <br>
-Timer updatePosTimer; //  <br>
+double updatePosRate; //  <br>
 
 abstract Initialize() // sets the values of the enemy <br>
 UpdatePos() //  <br>
 CheckCoords(List<int[]> path) //  <br>
-Pause(Timer timer) //  <br>
 TakeDamage(double amt) //  <br>
 
 ## Aircraft
