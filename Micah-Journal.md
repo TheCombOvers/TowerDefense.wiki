@@ -6,4 +6,4 @@
 |Time Spent|Date|Comments|
 |---------:|:------:|----------------------------------------|
 |10 Hours|N/A|Ascend|
-|50 Mins|11/18/19/|Class Time|
+|50 Mins|11/18/19|Class Time|
