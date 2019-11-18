@@ -7,4 +7,4 @@
 | 11/12/19 | Worked on Game Serialization Design | 4 |
 | 11/13/19 | Finished up Game Serialization Design and Wrote Road Map | 3 |
 |11/18/19 | Worked on Game Serialization interfaces | 1 |
-# Total: 11 hours
+### Total: 11 hours
