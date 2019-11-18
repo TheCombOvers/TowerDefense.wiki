@@ -52,40 +52,40 @@ The enemy will follow a set path on the map. The turrets will automatically rota
 
 ### Turrets
 Machine gun turret
-This turret can only target a single "ground" unit. It has a range of 5(?) and deals 1 damage per frame.
+This turret can only target a single "ground" unit. It has a range of 150 pixels and deals 4 damage per second.
 <br>
 Flak turret
-This turret can only target a single "air" unit. It has a range of 10(?) and deals 0.5 damage per frame.
+This turret can only target a single "air" unit. It has a range of 250 pixels and deals 2 damage per second.
 <br>
 Mortar turret
-This turret can only target a single "ground" unit. It has a range of 5(?) and deals 20 splash damage per 10 frames.
+This turret can only target a single "ground" unit. It has a range of 500 pixels and deals 50 splash damage per 5 seconds.
 <br>
 Stun turret
-This turret can only target a single "ground" or "air" unit. It has a range of 7(?) and deals 8 damage per 5 frames.
+This turret can only target a single "ground" or "air" unit. It has a range of 200 pixels and deals 15 damage per 2 seconds.
 <br>
 Laser turret
-This turret can only target a single "ground" or "air" unit. It has a range of 5(?) and deals 3 damage per frame.
+This turret can only target a single "ground" or "air" unit. It has a range of 200 pixels and deals 10 damage per second.
 <br>
 Tesla turret
-This turret can target multiple "ground" units. It has a range of 3(?) and deals 0.5 damage per frame.
+This turret can target multiple "ground" units. It has a range of 100 pixels and deals 3 damage per second.
 <br>
 ### Enemies
 Basic ground infantry
-This unit has 20 health and awards $5 upon death. "Ground" unit. <br>
+This unit has 20 health and awards $5 upon death. "Ground" unit. Moves 50 pixels per second. <br>
 Advanced ground infantry
-This unit has 50 health and awards $15 upon death. "Ground" unit. <br>
+This unit has 50 health and awards $15 upon death. "Ground" unit. Moves 30 pixels per second. <br>
 Basic ground vehicle
-This unit has 30 health and awards $10 upon death. "Ground" unit. <br>
+This unit has 30 health and awards $10 upon death. "Ground" unit. Moves 80 pixels per second. <br>
 Advanced ground vehicle
-This unit has 80 health and awards $25 upon death. "Ground" unit. <br>
+This unit has 80 health and awards $25 upon death. "Ground" unit. Moves 70 pixels per second. <br>
 Basic aircraft
-This unit has 20 health and awards $10 upon death. "Air" unit. <br>
+This unit has 20 health and awards $10 upon death. "Air" unit. Moves 50 pixels per second. <br>
 Advanced aircraft
-This unit has 60 health and awards $20 upon death. "Air" unit. <br>
+This unit has 60 health and awards $20 upon death. "Air" unit. Moves 30 pixels per second. <br>
 Ground boss
-This unit has 100 health and awards $50 upon death. "Ground" unit. <br>
+This unit has 100 health and awards $50 upon death. "Ground" unit. Moves 20 pixels per second. <br>
 Air boss
-This unit has 150 health and awards $75 upon death. "Air" unit. <br>
+This unit has 150 health and awards $75 upon death. "Air" unit. Moves 20 pixels per second. <br>
 
 ## Sound Effects and Background music
 
