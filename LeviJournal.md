@@ -6,3 +6,5 @@
 | 11/11/19 | Worked on Game Serialization Design and made recommendations on Game Model and High Scores | 1 |
 | 11/12/19 | Worked on Game Serialization Design | 4 |
 | 11/13/19 | Finished up Game Serialization Design and Wrote Road Map | 3 |
+|11/18/19 | Worked on Game Serialization interfaces | 1 |
+# Total: 11 hours
