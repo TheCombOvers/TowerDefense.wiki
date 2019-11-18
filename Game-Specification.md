@@ -6,8 +6,10 @@ This document contains the specifications of our Tower Defense game.
 * At the title screen, the player will choose their difficulty and what map they wish to play on
 * Any difficulty and map can be accessed from the start
 * Once the game begins the player places their initial towers
+* At the start of the game, the player will have 10 lives and an amount of money based off of the chosen difficulty
 * After the player is satisfied with their placement they can start the first wave of enemies
 * The player will earn points and cash upon destroying enemies
+* The player will lose a life if an enemy gets to the end of the path
 * The player can buy bigger and better towers with the cash earned from destroying the enemies
 * After the end of each wave, the player will have a "rest" period between waves to strategize and place towers. This will be around a minute.
 * The player may begin the next round before the rest period ends by clicking the start wave button
@@ -47,37 +49,43 @@ There will be three levels of difficulty. Easy, Medium and Hard. The Difficulty 
 If “Cheat” mode is enabled the player will start off with $999,999 and the player’s lives will not drop if an enemy gets to the end of the path. 
 ## AI Functionality
 The enemy will follow a set path on the map. The turrets will automatically rotate to an enemy within its attack radius and attack the enemy furthest along the path. For example, if two enemies (A&B) are within a turret’s attack radius and Enemy A is 50% complete with the path while the Enemy B is only 10% complete with the path, then the turret will target Enemy A until it is out of range. Once Enemy A is out of range, the turret will target Enemy B if it’s still in range. ##
-## Artwork
-This is where we will have artwork that we will use in the game.
 
 ### Turrets
 Machine gun turret
-
+This turret can only target a single "ground" unit. It has a range of 5(?) and deals 1 damage per frame.
+<br>
 Flak turret
-
+This turret can only target a single "air" unit. It has a range of 10(?) and deals 0.5 damage per frame.
+<br>
 Mortar turret
-
+This turret can only target a single "ground" unit. It has a range of 5(?) and deals 20 splash damage per 10 frames.
+<br>
 Stun turret
-
+This turret can only target a single "ground" or "air" unit. It has a range of 7(?) and deals 8 damage per 5 frames.
+<br>
 Laser turret
-
+This turret can only target a single "ground" or "air" unit. It has a range of 5(?) and deals 3 damage per frame.
+<br>
 Tesla turret
-
+This turret can target multiple "ground" units. It has a range of 3(?) and deals 0.5 damage per frame.
+<br>
 ### Enemies
 Basic ground infantry
-
+This unit has 20 health and awards $5 upon death. "Ground" unit. <br>
 Advanced ground infantry
-
+This unit has 50 health and awards $15 upon death. "Ground" unit. <br>
 Basic ground vehicle
-
+This unit has 30 health and awards $10 upon death. "Ground" unit. <br>
 Advanced ground vehicle
-
+This unit has 80 health and awards $25 upon death. "Ground" unit. <br>
 Basic aircraft
-
+This unit has 20 health and awards $10 upon death. "Air" unit. <br>
 Advanced aircraft
-
+This unit has 60 health and awards $20 upon death. "Air" unit. <br>
 Ground boss
-
+This unit has 100 health and awards $50 upon death. "Ground" unit. <br>
 Air boss
+This unit has 150 health and awards $75 upon death. "Air" unit. <br>
+
 ## Sound Effects and Background music
 
