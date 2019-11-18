@@ -51,40 +51,40 @@ If “Cheat” mode is enabled the player will start off with $999,999 and the p
 The enemy will follow a set path on the map. The turrets will automatically rotate to an enemy within its attack radius and attack the enemy furthest along the path. For example, if two enemies (A&B) are within a turret’s attack radius and Enemy A is 50% complete with the path while the Enemy B is only 10% complete with the path, then the turret will target Enemy A until it is out of range. Once Enemy A is out of range, the turret will target Enemy B if it’s still in range. ##
 
 ### Turrets
-Machine gun turret
+Machine gun turret <br>
 This turret can only target a single "ground" unit. It has a range of 150 pixels and deals 4 damage per second.
 <br>
-Flak turret
+Flak turret <br>
 This turret can only target a single "air" unit. It has a range of 250 pixels and deals 2 damage per second.
 <br>
-Mortar turret
+Mortar turret <br>
 This turret can only target a single "ground" unit. It has a range of 500 pixels and deals 50 splash damage per 5 seconds.
 <br>
-Stun turret
+Stun turret <br>
 This turret can only target a single "ground" or "air" unit. It has a range of 200 pixels and deals 15 damage per 2 seconds.
 <br>
-Laser turret
+Laser turret <br>
 This turret can only target a single "ground" or "air" unit. It has a range of 200 pixels and deals 10 damage per second.
 <br>
-Tesla turret
+Tesla turret <br>
 This turret can target multiple "ground" units. It has a range of 100 pixels and deals 3 damage per second.
 <br>
 ### Enemies
-Basic ground infantry
+Basic ground infantry <br>
 This unit has 20 health and awards $5 upon death. "Ground" unit. Moves 50 pixels per second. <br>
-Advanced ground infantry
+Advanced ground infantry <br>
 This unit has 50 health and awards $15 upon death. "Ground" unit. Moves 30 pixels per second. <br>
-Basic ground vehicle
+Basic ground vehicle <br>
 This unit has 30 health and awards $10 upon death. "Ground" unit. Moves 80 pixels per second. <br>
-Advanced ground vehicle
+Advanced ground vehicle <br>
 This unit has 80 health and awards $25 upon death. "Ground" unit. Moves 70 pixels per second. <br>
-Basic aircraft
+Basic aircraft <br>
 This unit has 20 health and awards $10 upon death. "Air" unit. Moves 50 pixels per second. <br>
-Advanced aircraft
+Advanced aircraft <br>
 This unit has 60 health and awards $20 upon death. "Air" unit. Moves 30 pixels per second. <br>
-Ground boss
+Ground boss <br>
 This unit has 100 health and awards $50 upon death. "Ground" unit. Moves 20 pixels per second. <br>
-Air boss
+Air boss <br>
 This unit has 150 health and awards $75 upon death. "Air" unit. Moves 20 pixels per second. <br>
 
 ## Sound Effects and Background music
