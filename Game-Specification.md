@@ -51,6 +51,7 @@ If “Cheat” mode is enabled the player will start off with $999,999 and the p
 The enemy will follow a set path on the map. The turrets will automatically rotate to an enemy within its attack radius and attack the enemy furthest along the path. For example, if two enemies (A&B) are within a turret’s attack radius and Enemy A is 50% complete with the path while the Enemy B is only 10% complete with the path, then the turret will target Enemy A until it is out of range. Once Enemy A is out of range, the turret will target Enemy B if it’s still in range. ##
 
 ### Turrets
+( range = diameter ) <br>
 Machine gun turret <br>
 This turret can only target a single "ground" unit. It has a range of 150 pixels and deals 4 damage per second.
 <br>
