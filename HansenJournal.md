@@ -8,4 +8,4 @@
 |11/13/2019| 3.12 hours | Worked on High Scores Section |
 |11/15/2019|  2 hours   | Worked on art|
 |11/18/2019|  2 hours   | Worked on art|
-|11/19/2019|  3 hours   | Worked on art|
+|11/19/2019|  5 hours   | Worked on art|
