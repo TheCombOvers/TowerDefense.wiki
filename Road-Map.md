@@ -7,7 +7,7 @@ Due Date: 11/22/19
 | Help Screen | Not started | Required | Micah | 
 | About Screen | Not started | Required | Micah |
 | Currency | Not Started  | Required | Alex |
-| Placing Turrets | Not started | Required | Alex |
+| Placing Turrets | Not started | Required | Kevin |
 | Create Sprites | In Progress | Required | Kevin |
 | Cheat Mode | Not started | Required | Levi |
 | Load/Save | Not Started | Required | Levi | 
