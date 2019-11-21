@@ -12,4 +12,5 @@
 |November 13, 2019 | Worked on Game Model wiki page. | 2.5 |
 |November 18, 2019 | Revised wiki pages. | 1.5 |
 |November 19, 2019 | Started path AI. | 1 |
-| Date | Total Time | 10.5 |
+|November 20, 2019 | Worked on path AI. | 1.5 |
+| Date | Total Time | 12 |
