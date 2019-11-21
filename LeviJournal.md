@@ -9,4 +9,4 @@
 |11/18/19 | Worked on Game Serialization interfaces | 1 |
 | 11/19/19 | implemented part of the load game method | 1.3 |
 | 11/120/19 | finished the load game method | 2 |
-### Total:12.3 hours
+### Total:14.3 hours
