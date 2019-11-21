@@ -10,7 +10,6 @@ Due Date: 11/22/19
 | Placing Turrets | Not started | Required | Alex |
 | Create Sprites | In Progress | Required | Kevin |
 | Cheat Mode | Not started | Required | Levi |
-| Scoring/High Scores | Not Started | Required | Kevin | 
 | Load/Save | Not Started | Required | Levi | 
 
 Due Date: 12/06/19 
@@ -21,7 +20,7 @@ Due Date: 12/06/19
 | Enemies | Not Started | Required | Kevin |
 | Turrets Firing | Not Started | Required | Levi | 
 | Difficulty lvls | Not Started | Optional | Micah |
-
+| Scoring/High Scores | Not Started | Required | Kevin | 
 Due Date: 12/09/19
 ## Release Candidate
 | Feature | Status | Type | Team Member |
