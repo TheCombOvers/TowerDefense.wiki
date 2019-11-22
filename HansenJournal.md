@@ -9,3 +9,5 @@
 |11/15/2019|  2 hours   | Worked on art|
 |11/18/2019|  2 hours   | Worked on art|
 |11/19/2019|  5 hours   | Worked on art|
+|11/20/2019|  3 hours   | Worked on art and Game Window|
+|11/21/2019|  5 hours   | Worked on art, Game Window, and |
