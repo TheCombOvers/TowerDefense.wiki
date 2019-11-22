@@ -14,4 +14,4 @@
 |November 19, 2019 | Started path AI. | 1 |
 |November 20, 2019 | Worked on path AI. | 1.5 |
 |November 21, 2019 | Finished path AI. Finished Spawner class. Started on Turret range detection. Modified some values. | 4 |
-| Date | Total Time | 12 |
+| Date | Total Time | 16 |
