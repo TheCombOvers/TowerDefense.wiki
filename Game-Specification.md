@@ -51,24 +51,24 @@ If “Cheat” mode is enabled the player will start off with $999,999 and the p
 The enemy will follow a set path on the map. The turrets will automatically rotate to an enemy within its attack radius and attack the enemy furthest along the path. For example, if two enemies (A&B) are within a turret’s attack radius and Enemy A is 50% complete with the path while the Enemy B is only 10% complete with the path, then the turret will target Enemy A until it is out of range. Once Enemy A is out of range, the turret will target Enemy B if it’s still in range. ##
 
 ### Turrets
-( range = diameter ) <br>
+( range = radius) <br>
 Machine gun turret <br>
-This turret can only target a single "ground" unit. It has a range of 125 pixels and deals 4 damage per second.
+This turret can only target a single "ground" unit. It has a range of 125 pixels and deals 4 damage per second. It costs $50.
 <br>
 Flak turret <br>
-This turret can only target a single "air" unit. It has a range of 225 pixels and deals 2 damage per second.
+This turret can only target a single "air" unit. It has a range of 225 pixels and deals 2 damage per second. It costs $75.
 <br>
 Mortar turret <br>
-This turret can only target a single "ground" unit. It has a range of 375 pixels and deals 50 splash damage per 5 seconds.
+This turret can only target a single "ground" unit. It has a range of 375 pixels and deals 50 splash damage per 5 seconds. It costs $150.
 <br>
 Stun turret <br>
-This turret can only target a single "ground" or "air" unit. It has a range of 200 pixels and deals 15 damage per 2 seconds.
+This turret can only target a single "ground" or "air" unit. It has a range of 200 pixels and deals 15 damage per 2 seconds. It costs $200.
 <br>
 Laser turret <br>
-This turret can only target a single "ground" or "air" unit. It has a range of 175 pixels and deals 10 damage per second.
+This turret can only target a single "ground" or "air" unit. It has a range of 175 pixels and deals 10 damage per second. It costs $125.
 <br>
 Tesla turret <br>
-This turret can target multiple "ground" units. It has a range of 100 pixels and deals 3 damage per second.
+This turret can target multiple "ground" units. It has a range of 100 pixels and deals 3 damage per second. It costs $175.
 <br>
 ### Enemies
 Basic ground infantry <br>
