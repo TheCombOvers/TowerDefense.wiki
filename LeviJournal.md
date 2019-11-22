@@ -8,5 +8,7 @@
 | 11/13/19 | Finished up Game Serialization Design and Wrote Road Map | 3 |
 |11/18/19 | Worked on Game Serialization interfaces | 1 |
 | 11/19/19 | implemented part of the load game method | 1.3 |
-| 11/120/19 | finished the load game method | 2 |
+| 11/20/19 | finished the load game method | 2 |
+| 11/21/19 | finished serialization for now | 6.5 |
+| 11/21/19 | finishing up alpha | 2- |
 ### Total:14.3 hours
