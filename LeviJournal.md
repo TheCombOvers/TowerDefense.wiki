@@ -10,5 +10,5 @@
 | 11/19/19 | implemented part of the load game method | 1.3 |
 | 11/20/19 | finished the load game method | 2 |
 | 11/21/19 | finished serialization for now | 6.5 |
-| 11/21/19 | finishing up alpha | 2pm- |
-### Total:20.8 hours
+| 11/21/19 | finishing up alpha | 7 |
+### Total:27.8 hours
