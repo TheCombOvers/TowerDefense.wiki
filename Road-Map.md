@@ -3,19 +3,19 @@ Due Date: 11/22/19
 ## Alpha 
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Main Menu | Not started | Required | Micah |
-| Help Screen | Not started | Required | Micah | 
-| About Screen | Not started | Required | Micah |
-| Currency | Not Started  | Required | Alex |
-| Placing Turrets | Not started | Required | Kevin |
+| Main Menu | Finished | Required | Micah |
+| Help Screen | Finished | Required | Micah | 
+| About Screen | Finished | Required | Micah |
+| Currency | Finished  | Required | Alex |
+| Placing Turrets | In Progress | Required | Kevin |
 | Create Sprites | In Progress | Required | Kevin |
-| Cheat Mode | Not started | Required | Levi |
-| Load/Save | Not Started | Required | Levi | 
+| Load/Save | Finished | Required | Levi | 
 
 Due Date: 12/06/19 
 ## Beta
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
+| Cheat Mode | Not started | Required | Levi |
 | Waves | Not Started | Optional | Alex |
 | Enemies | Not Started | Required | Kevin |
 | Turrets Firing | Not Started | Required | Levi | 
