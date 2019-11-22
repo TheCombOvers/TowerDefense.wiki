@@ -7,6 +7,7 @@ Due Date: 11/22/19
 | Help Screen | Finished | Required | Micah | 
 | About Screen | Finished | Required | Micah |
 | Currency | Finished  | Required | Alex |
+| Enemies (initial) | Not Started | Required | Levi/Alex|
 | Placing Turrets | In Progress | Required | Kevin |
 | Create Sprites | In Progress | Required | Kevin |
 | Load/Save | Finished | Required | Levi | 
@@ -21,6 +22,7 @@ Due Date: 12/06/19
 | Turrets Firing | Not Started | Required | Levi | 
 | Difficulty lvls | Not Started | Optional | Micah |
 | Scoring/High Scores | Not Started | Required | Kevin | 
+
 Due Date: 12/09/19
 ## Release Candidate
 | Feature | Status | Type | Team Member |
