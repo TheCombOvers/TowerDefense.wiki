@@ -14,4 +14,4 @@
 |11/22/2019|  1 hour    | Worked on art and Tower Placement|
 
 ## Total Time
-25.4 hours
+26.4 hours
