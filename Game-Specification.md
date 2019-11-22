@@ -59,7 +59,7 @@ Flak turret <br>
 This turret can only target a single "air" unit. It has a range of 225 pixels and deals 2 damage per second. It costs $75.
 <br>
 Mortar turret <br>
-This turret can only target a single "ground" unit. It has a range of 375 pixels and deals 50 splash damage per 5 seconds. It costs $150.
+This turret can only target a single "ground" unit. It has a range of 275 pixels and deals 50 splash damage per 5 seconds. It costs $150.
 <br>
 Stun turret <br>
 This turret can only target a single "ground" or "air" unit. It has a range of 200 pixels and deals 15 damage per 2 seconds. It costs $200.
