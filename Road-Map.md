@@ -8,7 +8,7 @@ Due Date: 11/22/19
 | About Screen | Finished | Required | Micah |
 | Currency | Finished  | Required | Kevin |
 | Enemies (initial) | Finished | Required | Levi/Alex|
-| Placing Turrets | In Progress | Required | Kevin |
+| Placing Turrets | Finished | Required | Kevin |
 | Create Sprites | Finished| Required | Kevin |
 | Load/Save | Finished | Required | Levi | 
 
