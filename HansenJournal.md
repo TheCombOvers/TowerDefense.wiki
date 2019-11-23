@@ -11,7 +11,7 @@
 |11/19/2019|  5 hours   | Worked on art|
 |11/20/2019|  3 hours   | Worked on art and Game Window|
 |11/21/2019|  5 hours   | Worked on art, Game Window, and Tower Placement|
-|11/22/2019|  1 hour    | Worked on art and Tower Placement|
+|11/22/2019|  7 hours    | Worked on art and Tower Placement|
 
 ## Total Time
-26.4 hours
+32.4 hours
