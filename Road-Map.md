@@ -18,7 +18,7 @@ Due Date: 12/06/19
 |---|---|---|---|
 | Cheat Mode | Not started | Required | Levi |
 | Waves | Not Started | Optional | Alex |
-| Enemies | Not Started | Required | Kevin |
+| Enemies | Started | Required | Kevin |
 | Turrets Firing | Not Started | Required | Levi | 
 | Difficulty lvls | Not Started | Optional | Micah |
 | Scoring/High Scores | Not Started | Required | Kevin | 
