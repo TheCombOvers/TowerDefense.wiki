@@ -14,7 +14,7 @@ The file for storing the level information will have each of these types of info
 * With their type (TYPE), x grid coordinates, (XGRIDPOS), y grid coordinates (YGRIDPOS)
 
 The generic example and a regular example is as follows:
-![](example.png)
+![](https://github.com/TheCombOvers/TowerDefense/blob/master/example.png)
 
 Relevant source code files:
 
