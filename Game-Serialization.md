@@ -6,6 +6,7 @@ The file for storing the level information will have each of these types of info
 * How many Waves are required to win/difficulty (WAVTOT)
 * How many enemies are left (WAVEPROG)
 * The players current score and money (SCORE, MONEY)
+* The players health (The first instance of HEALTH)
 * The enemies currently spawned in the game (The entries between ENEMIES and TURRETS)
 * With the enemies type (TYPE), x coordinates, (XPOS), y coordinates (YPOS), and their health (HEALTH)
 * If there are no enemies then ENEMIES and that section will be omitted
