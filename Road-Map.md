@@ -17,11 +17,12 @@ Due Date: 12/06/19
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Cheat Mode | Not started | Required | Levi |
+| Turrets Firing | Not Started | Required | Levi/Alex |
 | Waves | Not Started | Optional | Alex |
 | Enemies | Started | Required | Kevin |
-| Turrets Firing | Not Started | Required | Levi | 
-| Difficulty lvls | Not Started | Optional | Micah |
 | Scoring/High Scores | Not Started | Required | Kevin | 
+| Difficulty lvls | Not Started | Optional | Micah |
+| Adding GUI Elements | Started | Optional | Micah | 
 
 Due Date: 12/09/19
 ## Release Candidate
@@ -34,7 +35,7 @@ Due Date: 12/09/19
 ## Bonus Goals
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Tower Upgrades | Not Started | Optional | Kevin?Levi |
+| Tower Upgrades | Not Started | Optional | Kevin/Levi |
 | Special Abilities | Not Started | Optional | Alex/Micah |
 
 ## Key Responsibilities
