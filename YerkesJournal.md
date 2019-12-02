@@ -2,7 +2,7 @@
 
 ## Yerkes's Journal
 
-| Date| Tasks accomplished | time spent (hours)|
+| Date| Tasks accomplished | Time Spent (hours)|
 |-----------|-----------------------------|----|
 |November 5, 2019 | Worked on Wiki pages. Decided on the game proposal. sketched a concept screen.| 1.5|
 |November 8, 2019 | Worked on Game Specification. | 1 |
