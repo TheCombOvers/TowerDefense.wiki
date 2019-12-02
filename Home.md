@@ -8,4 +8,4 @@
 * [Yerkes Journal](https://github.com/TheCombOvers/TowerDefense/wiki/YerkesJournal)
 * [Hanson Journal](https://github.com/TheCombOvers/TowerDefense/wiki/HansenJournal)
 * [Douglas Journal](https://github.com/TheCombOvers/TowerDefense/wiki/LeviJournal)
-* [Micah Journal](https://github.com/TheCombOvers/TowerDefense/wiki/Micah-Journal)
+* [Hanevich Journal](https://github.com/TheCombOvers/TowerDefense/wiki/Micah-Journal)
