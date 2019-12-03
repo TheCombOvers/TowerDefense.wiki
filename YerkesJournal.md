@@ -15,5 +15,6 @@
 |November 20, 2019 | Worked on path AI. | 1.5 |
 |November 21, 2019 | Finished path AI. Finished Spawner class. Started on Turret range detection. Modified some values. | 4 |
 |November 22, 2019 | Revised path AI. Revised Spawner class. Revised some values. Built update methods. | 7 |
-|December 2, 2019 | ??? | ? |
-| Date | Total Time | 23 |
+|December 2, 2019 | Finished Turret range detection and dealing damage to the enemies for most turrets. | 1 |
+|December 3, 2019 | Revised tower placement. fixed minor bugs with range detection and damaging enemies. | 2 |
+| Date | Total Time | 26 |
