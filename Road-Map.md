@@ -16,8 +16,8 @@ Due Date: 12/06/19
 ## Beta
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Cheat Mode | Not started | Required | Levi |
-| Turrets Firing | Not Started | Required | Levi/Alex |
+| Cheat Mode | Finished | Required | Levi |
+| Turrets Firing | Started | Required | Levi/Alex |
 | Waves | Started | Optional | Alex |
 | Enemies | Started | Required | Kevin |
 | Scoring/High Scores | Not Started | Required | Kevin | 
