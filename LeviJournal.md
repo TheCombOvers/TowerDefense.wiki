@@ -11,4 +11,5 @@
 | 11/20/19 | finished the load game method | 2 |
 | 11/21/19 | finished serialization for now | 6.5 |
 | 11/21/19 | finishing up alpha | 7 |
-### Total:27.8 hours
+| 12/2/19 | added cheat mode and fixed model view separation | 4 |
+### Total:31.8 hours
