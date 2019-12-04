@@ -21,8 +21,9 @@ Due Date: 12/06/19
 | Waves | Started | Optional | Alex |
 | Enemies | Started | Required | Kevin |
 | Scoring/High Scores | Not Started | Required | Kevin | 
-| Difficulty lvls | Not Started | Optional | Micah |
+| Difficulty lvls | Started | Optional | Micah |
 | Adding GUI Elements | Started | Optional | Micah | 
+| Sound Effects| Not Started | Required| Micah |
 
 Due Date: 12/09/19
 ## Release Candidate
