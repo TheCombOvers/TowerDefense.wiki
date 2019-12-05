@@ -31,7 +31,6 @@ Due Date: 12/09/19
 |---|---|---|---|
 | Mobile Version | Not Started | Optional | All |
 | Time Speed Up | Not Started | Optional | Kevin |  
-| Sound Effects| Not Started | Optional | Micah |
 
 ## Bonus Goals
 | Feature | Status | Type | Team Member |
