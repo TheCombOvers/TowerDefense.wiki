@@ -12,5 +12,7 @@
 | 11/21/19 | finished serialization for now | 6.5 |
 | 11/21/19 | finishing up alpha | 7 |
 | 12/2/19 | added cheat mode and fixed model view separation | 4 |
-| 12/3/19 | fixed many different things and implemented save and load for enemies | 2 |
-### Total:33.8 hours
+| 12/3/19 | fixed many different things and implemented save and load for enemies | 3 |
+| 12/4/19 | changed some things regarding turrets and finished load and save for turrets | 4 |
+| 12/5/19 | bug fixes and | |
+### Total:39.8 hours
