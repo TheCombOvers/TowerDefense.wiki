@@ -10,7 +10,7 @@ Due Date: 11/22/19
 | Enemies (initial) | Finished | Required | Levi/Alex|
 | Placing Turrets | Finished | Required | Kevin |
 | Create Sprites | Finished| Required | Kevin |
-| Load/Save | In Progress | Required | Levi | 
+| Load/Save | Finished | Required | Levi | 
 
 Due Date: 12/06/19 
 ## Beta
