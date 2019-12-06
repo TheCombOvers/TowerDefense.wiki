@@ -18,5 +18,5 @@
 |12/05/2019|  7 hours   | Worked on High Scores and art|
 |12/06/2019|  2 hours   | Worked on High Scores|
 
-## Total Time
+#### Total Time
 47.4 hours
