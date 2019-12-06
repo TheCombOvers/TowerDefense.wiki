@@ -21,7 +21,7 @@ Due Date: 12/06/19
 | Turrets Firing | Finished | Required | Alex |
 | Waves | Finished| Optional | Alex |
 | Enemies | Finished | Required | Kevin |
-| Scoring/High Scores | Started | Required | Kevin | 
+| Scoring/High Scores | Finished | Required | Kevin | 
 | Difficulty lvls | Started | Optional | Micah |
 | Adding GUI Elements | Started | Optional | Micah | 
 | Sound Effects| Started | Required| Micah |
