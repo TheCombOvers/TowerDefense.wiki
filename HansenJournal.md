@@ -15,7 +15,8 @@
 |12/02/2019|  2 hours   | Worked on art and money reward|
 |12/03/2019|  2 hours   | Worked on art|
 |12/04/2019|  2 hours   | Worked on High Scores|
-|12/05/2019|  
+|12/05/2019|  7 hours   | Worked on High Scores and art|
+|12/06/2019|  2 hours   | Worked on High Scores|
 
 ## Total Time
-38.4 hours
+47.4 hours
