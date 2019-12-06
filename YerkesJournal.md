@@ -18,4 +18,5 @@
 |December 2, 2019 | Finished Turret range detection and dealing damage to the enemies for most turrets. | 1 |
 |December 3, 2019 | Revised tower placement. fixed minor bugs with range detection and damaging enemies. | 2 |
 |December 4, 2019 | organized methods. revised spawner class. added turret and enemy rotation. cleaned methods and variables. | 4.5 |
+|December 5, 2019 | Rebuilt spawner methods. tweaked methods and variables. | 6.5 |
 | Date | Total Time | 26 |
