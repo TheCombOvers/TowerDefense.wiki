@@ -17,13 +17,13 @@ Due Date: 12/06/19
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Cheat Mode | Finished | Required | Levi |
-| Turrets Firing | Started | Required | Levi/Alex |
-| Waves | Started | Optional | Alex |
+| Turrets Firing | Finished | Required | Levi/Alex |
+| Waves | Finished| Optional | Alex |
 | Enemies | Finished | Required | Kevin |
 | Scoring/High Scores | Started | Required | Kevin | 
 | Difficulty lvls | Started | Optional | Micah |
 | Adding GUI Elements | Started | Optional | Micah | 
-| Sound Effects| Not Started | Required| Micah |
+| Sound Effects| Started | Required| Micah |
 
 Due Date: 12/09/19
 ## Release Candidate
