@@ -17,7 +17,8 @@ Due Date: 12/06/19
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Cheat Mode | Finished | Required | Levi |
-| Turrets Firing | Finished | Required | Levi/Alex |
+| Selling Turrets | Finished | optional | Levi |
+| Turrets Firing | Finished | Required | Alex |
 | Waves | Finished| Optional | Alex |
 | Enemies | Finished | Required | Kevin |
 | Scoring/High Scores | Started | Required | Kevin | 
