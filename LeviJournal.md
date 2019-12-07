@@ -15,5 +15,5 @@
 | 12/3/19 | fixed many different things and implemented save and load for enemies | 3 |
 | 12/4/19 | changed some things regarding turrets and finished load and save for turrets | 4 |
 | 12/5/19 | bug fixes (lots), added tower selling and selection | 6 |
-| 12/6/19 | not sure yet |  |
-### Total:45.8 hours
+| 12/6/19 | bug fixes, lots of them, and helped with difficulty and finishing touches for beta | 3 |
+### Total:48.8 hours
