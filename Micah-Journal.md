@@ -1,4 +1,4 @@
-|**Total Time:**|_33 Hours, 50 Mins_|
+|**Total Time:**|_34 Hours, 50 Mins_|
 |:----------:|--------------------------|
 
 ***
@@ -14,3 +14,4 @@
 |2.2 Hours|12/03/19|Class Time, finished Difficulty Page|
 |50 Mins|12/04/19|Class Time|
 |8.5 Hours|12/06/19|Preparing for Beta|
+|1 Hour|12/06/19|Beta pushed and cleaned up|
