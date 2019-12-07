@@ -13,4 +13,4 @@
 |50 Mins|12/02/19|Class Time, GUI updates|
 |2.2 Hours|12/03/19|Class Time, finished Difficulty Page|
 |50 Mins|12/04/19|Class Time|
-|8.5 Hours|12/06/19||
+|8.5 Hours|12/06/19|Preparing for Beta|
