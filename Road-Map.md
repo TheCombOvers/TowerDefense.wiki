@@ -30,13 +30,14 @@ Due Date: 12/09/19
 ## Release Candidate
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Mobile Version | Not Started | Optional | All |
-| Time Speed Up | Not Started | Optional | Alex|  
+| Polish Sound Effects | Started | Required| Micah |
+| Time Speed Up | Finished | Finished | Alex |  
+| Tower Upgrades | Not Started | Optional | The Rest of Us |
+
 
 ## Bonus Goals
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Tower Upgrades | Not Started | Optional | Kevin/Levi |
 | Special Abilities | Not Started | Optional | Alex/Micah |
 
 ## Key Responsibilities
