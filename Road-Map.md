@@ -31,7 +31,7 @@ Due Date: 12/09/19
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Mobile Version | Not Started | Optional | All |
-| Time Speed Up | Not Started | Optional | ALex|  
+| Time Speed Up | Not Started | Optional | Alex|  
 
 ## Bonus Goals
 | Feature | Status | Type | Team Member |
