@@ -24,14 +24,14 @@ Due Date: 12/06/19
 | Scoring/High Scores | Finished | Required | Kevin | 
 | Difficulty lvls | Finished| Optional | Micah |
 | Adding GUI Elements | Finished| Optional | Micah | 
-| Sound Effects| Finsihed(very buggy) | Required| Micah |
+| Sound Effects| Finished(very buggy) | Required| Micah |
 
 Due Date: 12/09/19
 ## Release Candidate
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
 | Polish Sound Effects | Started | Required| Micah |
-| Time Speed Up | Finished | Finished | Alex |  
+| Time Speed Up | Finished | Required | Alex |  
 | Tower Upgrades | Not Started | Optional | The Rest of Us |
 
 
