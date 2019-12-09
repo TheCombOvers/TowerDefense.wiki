@@ -19,7 +19,7 @@
 |December 3, 2019 | Revised tower placement. fixed minor bugs with range detection and damaging enemies. | 2 |
 |December 4, 2019 | organized methods. revised spawner class. added turret and enemy rotation. Cleaned methods and variables. | 4.5 |
 |December 5, 2019 | Rebuilt spawner methods. Tweaked methods and variables. | 6.5 |
-|December 6, 2019 |  | 4 |
-|December 7, 2019 | set up next wave timer. adjusted GUI numbers. Set stun tower to stun enemies | 3.75 |
-|December 8, 2019 |  | 12:45-3:30,  |
+|December 6, 2019 | added more map paths. Reworked attack method. set up the next wave timer. adjusted GUI numbers. | 4 |
+|December 7, 2019 | finished the next wave timer. adjusted more numbers. Set stun tower to stun enemies | 3.75 |
+|December 8, 2019 | Set Telsa tower to damage multiple targets. set mortar to deal splash damage. | 12:45-3:30  |
 | Date | Total Time | 44.75 |
