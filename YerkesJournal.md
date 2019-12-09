@@ -21,5 +21,5 @@
 |December 5, 2019 | Rebuilt spawner methods. Tweaked methods and variables. | 6.5 |
 |December 6, 2019 |  | 4 |
 |December 7, 2019 | set up next wave timer. adjusted GUI numbers. Set stun tower to stun enemies | 3.75 |
-|December 8, 2019 |  | 12:45-/ |
+|December 8, 2019 |  | 12:45-3:30,  |
 | Date | Total Time | 44.75 |
