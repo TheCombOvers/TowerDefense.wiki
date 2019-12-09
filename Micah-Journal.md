@@ -15,7 +15,7 @@
 |1 Hour|12/04/19|Class Time|
 |8.5 Hours|12/06/19|Preparing for Beta|
 |1 Hour|12/06/19|Beta pushed and cleaned up|
-|.5 Hours
+|.5 Hours|12/06/19|Visual Reworks|
 |9 Hours|12/07/19|Sound development|
 |1 Hour|12/08/19|Sound development|
 |1 Hour|12/09/19|Class Time|
