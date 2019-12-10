@@ -18,4 +18,5 @@
 | 12/6/19 | bug fixes, lots of them, and helped with difficulty and finishing touches for beta | 3 |
 | 12/7/19 | bug fixes, added turret upgrades, and added more bugs yay | 3 |
 | 12/8/19 | finishing turret selection | 2 |
-### Total:53.8 hours
+| 12/9/19 | bug fixing  | 1 |
+### Total:54.8 hours
