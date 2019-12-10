@@ -17,7 +17,7 @@
 |12/04/2019|  2 hours   | Worked on High Scores|
 |12/05/2019|  7 hours   | Worked on High Scores and art|
 |12/06/2019|  2 hours   | Worked on High Scores|
-|12/09/2019| 2.5 hours  | Worked on tower firing flashes, art, and high scores|
+|12/09/2019|  4 hours   | Worked on tower firing flashes, art, and high scores|
 
 #### Total Time
-49.9 hours
+51.4 hours
