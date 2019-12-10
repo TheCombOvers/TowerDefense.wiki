@@ -32,7 +32,7 @@ Due Date: 12/09/19
 |---|---|---|---|
 | Polish Sound Effects | Started | Required| Micah |
 | Time Speed Up | Finished | Required | Alex |  
-| Tower Upgrades | Not Started | Optional | Levi |
+| Tower Upgrades | Finished | Optional | Levi |
 | Turret Selection | Finished | Optional | Levi | 
 | Tower Special Firing | Finished | Optional| Alex |
 | Muzzle Flash | In progress | Optional | Kevin |
