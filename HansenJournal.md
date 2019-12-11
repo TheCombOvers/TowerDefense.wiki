@@ -21,4 +21,4 @@
 |12/11/2019| 3.5 hours  | Worked on tower firing flashes, high scores, and meeting final criteria|
 
 #### Total Time
-54.9 hours
+55 hours
