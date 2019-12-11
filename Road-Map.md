@@ -35,7 +35,7 @@ Due Date: 12/09/19
 | Tower Upgrades | Finished | Optional | Levi |
 | Turret Selection | Finished | Optional | Levi | 
 | Tower Special Firing | Finished | Optional| Alex |
-| Muzzle Flash | In progress | Optional | Kevin |
+| Muzzle Flash | Finished | Optional | Kevin |
 
 ## Bonus Goals
 | Feature | Status | Type | Team Member |
