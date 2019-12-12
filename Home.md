@@ -1,4 +1,5 @@
 # Game
+![MainMenuImage](https://raw.githubusercontent.com/TheCombOvers/TowerDefense/master/mainMenu.png)
 * [Project Proposal](https://github.com/TheCombOvers/TowerDefense/wiki/Proposal)
 # Design
 * [Design](https://github.com/TheCombOvers/TowerDefense/wiki/Design)
