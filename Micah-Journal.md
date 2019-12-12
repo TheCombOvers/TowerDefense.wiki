@@ -19,3 +19,5 @@
 |9 Hours|12/07/19|Sound development|
 |1 Hour|12/08/19|Sound development|
 |1 Hour|12/09/19|Class Time|
+|6 Hours|12/10/19|Bug fixing|
+|5 Hours|12/11/19|Commenting, preparing for release|
