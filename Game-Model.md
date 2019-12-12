@@ -75,32 +75,47 @@ Upgrade() // increases the turret's damage and upgrade cost values. <br>
 ## Flak
 Turret subclass that can only attack "air" enemies. //  <br>
   <br>
-Initialize() // sets the values of the turret
+static Flak MakeFlak(double x, double y, int index) // takes the x and y coordinates of its gui counterpart as well as the gui's list index and returns a default flak object. <br>
+
+Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if it is in range, checks to see if it is a ground or air unit, and then deals damage to it at a set interval. Calls parent attack method. <br>
 
 ## Laser
 Turret subclass that can attack "air" and "ground" enemies. //  <br>
-  <br>
-Initialize() // sets the values of the turret
+static Laser MakeLaser(double x, double y, int index) // takes the x and y coordinates of its gui counterpart as well as the gui's list index and returns a default laserobject. <br>
+
+Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if it is in range, checks to see if it is a ground or air unit, and then deals damage to it at a set interval. Calls parent attack method. <br>
 
 ## MachineGun
 Turret subclass that can only attack "ground" enemies. //  <br>
   <br>
-Initialize() // sets the values of the turret
+static MachineGun MakeMachineGun(double x, double y, int index) // takes the x and y coordinates of its gui counterpart as well as the gui's list index and returns a default machinegun object. <br>
+
+Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if it is in range, checks to see if it is a ground or air unit, and then deals damage to it at a set interval. Calls parent attack method. <br>
 
 ## Mortar
 Turret subclass that can only attack "ground" enemies. Does "splash" damage. //  <br>
   <br>
-Initialize() // sets the values of the turret
+static Mortar MakeMortar(double x, double y, int index) // takes the x and y coordinates of its gui counterpart as well as the gui's list index and returns a default mortar object. <br>
+
+Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if it is in range, checks to see if it is a ground or air unit, and then deals damage to enemies within a small range at a set interval. Calls parent attack method. <br>
+        
 
 ## Stun
 Turret subclass that can attack "air" and "ground" enemies. Does the "stun" effect. //  <br>
   <br>
-Initialize() // sets the values of the turret
+static Stun MakeStun(double x, double y, int index) // takes the x and y coordinates of its gui counterpart as well as the gui's list index and returns a default stun object.
+<br>
+Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if it is in range, checks to see if it is a ground or air unit, and then deals damage to it as well as sets the enemy's stun value at a set interval. Calls parent attack method. <br>
+        
 
 ## Tesla
 Turret subclass that can only attack "ground" enemies. It can damage multiple enemies at once. //  <br>
   <br>
-Initialize() // sets the values of the turret
+static Tesla MakeTesla(double x, double y, int index) // takes the x and y coordinates of its gui counterpart as well as the gui's list index and returns a default tesla object.
+ <br>
+
+Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if any are in range, checks to see if they are ground or air units, and then deals damage to all of them at a set interval. Calls parent attack method. <br>
+List<Enemy> DetectEnemies(List<Enemy> enemies) // calculates the distance between the turret and the enemies. if the enemy is within range, then it adds the enemy to a list and returns the list. <br>
 
 ## Enemy
 Abstract Parent class that contains the core methods and variables for the enemies. //  <br>
