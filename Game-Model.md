@@ -66,10 +66,10 @@ static event EventHandler<int> RotateTurret; // the gui rotate turret event<br>
 static event EventHandler<string> PlaySound; // the gui sound event for turret firing<br>
 static Action<string, int, bool> ChangeImage; // the gui event that animates turret firing <br>
 
-Attack(Enemy e) // searches for an enemy in range and points to it. plays sound and animates muzzle flash when firing. <br>
-DetectEnemy(List<Enemy> enemies) // calculates the distance between the turret and the enemies. if the enemy is within range and furthest along the path, then it returns that enemy. <br>
-double CalculateDistance(double xPos, double yPos, double posX, double posY) // calculates the distance between two x and y coordinates and returns it. <br>
-int CalculateRotation(double xPos, double yPos, double posX, double posY) // calculates the angle between two x and y coordinates and returns it. <br>
+Attack(Enemy e) // searches for an enemy in range and points to it. plays sound and animates muzzle flash when firing. <br><br>
+DetectEnemy(List<Enemy> enemies) // calculates the distance between the turret and the enemies. if the enemy is within range and furthest along the path, then it returns that enemy. <br><br>
+double CalculateDistance(double xPos, double yPos, double posX, double posY) // calculates the distance between two x and y coordinates and returns it. <br><br>
+int CalculateRotation(double xPos, double yPos, double posX, double posY) // calculates the angle between two x and y coordinates and returns it. <br><br>
 Upgrade() // increases the turret's damage and upgrade cost values. <br>
 
 ## Flak
@@ -114,7 +114,7 @@ Turret subclass that can only attack "ground" enemies. It can damage multiple en
 static Tesla MakeTesla(double x, double y, int index) // takes the x and y coordinates of its gui counterpart as well as the gui's list index and returns a default tesla object.
  <br>
 
-Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if any are in range, checks to see if they are ground or air units, and then deals damage to all of them at a set interval. Calls parent attack method. <br>
+Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if any are in range, checks to see if they are ground or air units, and then deals damage to all of them at a set interval. Calls parent attack method. <br><br>
 List<Enemy> DetectEnemies(List<Enemy> enemies) // calculates the distance between the turret and the enemies. if the enemy is within range, then it adds the enemy to a list and returns the list. <br>
 
 ## Enemy
@@ -132,8 +132,8 @@ int imageID; // the reference used to determine what image file to use<br>
 int imageIndex; // the reference for the gui enemy list<br>
 static event EventHandler<int> RotateEnemy; // gui event to rotate the enemy<br>
 
-UpdatePos() // changes the x or y position of the enemy based off the CheckCoords direction. doesn't move if stun value is > 0.  <br>
-CheckCoords(List<int[]> path) // checks the enemy position compared to the given map path. tells the updatePos whether to modify the x or y coord of the enemy. when the enemy position is close to the path change, it sets the speed to + or - and returns a string that says x or y. For example, if speed is negative and it returns 'x', then the sprite will move to the left. Calls game takelife method and spawner remove method if the enemy gets to the end of the path. returns a point on the path.  <br>
+UpdatePos() // changes the x or y position of the enemy based off the CheckCoords direction. doesn't move if stun value is > 0.  <br><br>
+CheckCoords(List<int[]> path) // checks the enemy position compared to the given map path. tells the updatePos whether to modify the x or y coord of the enemy. when the enemy position is close to the path change, it sets the speed to + or - and returns a string that says x or y. For example, if speed is negative and it returns 'x', then the sprite will move to the left. Calls game takelife method and spawner remove method if the enemy gets to the end of the path. returns a point on the path.  <br><br>
 TakeDamage(double amt) // decrements enemy health by an amount  <br>
 
 ## Aircraft
