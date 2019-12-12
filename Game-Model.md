@@ -4,21 +4,21 @@
 
 ## Game
 Overseer of the game model. It holds the key variables and methods that are essential to the game. <br>
-int difficulty; // number of waves required to win the game
-int currentWave; // the wave the player is currently on. used for game gui.
-bool isWaveOver; // boolean to see if the wave is finished
-static bool cheatMode; // boolean to determine if the player loses lives and starting money amount
-int waveProgress; // the wave the player is on. used for game logic.
-static int money; // player's money
-int score; // player's score
-static int lives; // player's lives
-bool gameOver; // boolean to determine if game is over.
-static Map map; // Map object used to determine the gui map and virtual path
-List<Turret> currentTurrets = new List<Turret>(); // list of turrets  currently on the screen
-List<Enemy> currentEnemies = new List<Enemy>();  // list of enemies currently on the field
-Spawner spawner; // spawner object used to create enemy instances.
-Action<Enemy> addEnemy; // delegate used by spawner to add an enemy virtually and to gui
-Action<Enemy, bool> removeEnemy; // delegate used by spawner to remove an enemy virtually and from gui
+int difficulty; // number of waves required to win the game <br>
+int currentWave; // the wave the player is currently on. used for game gui.<br>
+bool isWaveOver; // boolean to see if the wave is finished<br>
+static bool cheatMode; // boolean to determine if the player loses lives and starting money amount<br>
+int waveProgress; // the wave the player is on. used for game logic.<br>
+static int money; // player's money<br>
+int score; // player's score<br>
+static int lives; // player's lives<br>
+bool gameOver; // boolean to determine if game is over.<br>
+static Map map; // Map object used to determine the gui map and virtual path<br>
+List<Turret> currentTurrets = new List<Turret>(); // list of turrets  currently on the screen<br>
+List<Enemy> currentEnemies = new List<Enemy>();  // list of enemies currently on the field<br>
+Spawner spawner; // spawner object used to create enemy instances.<br>
+Action<Enemy> addEnemy; // delegate used by spawner to add an enemy virtually and to gui<br>
+Action<Enemy, bool> removeEnemy; // delegate used by spawner to remove an enemy virtually and from gui<br>
  <br>
 LoadGame() // loads the game to the saved state <br>
 UpdateModel() // updates all the turrets and enemies <br>
@@ -28,10 +28,16 @@ SaveGame() // saves the state of the game <br>
 
 ## Spawner
 Handles the spawning of enemy waves. <br>
-List<Enemy> enemies // list of the enemies on screen <br>
-double spawnRate // spawns an enemy every tick <br>
+static List<Enemy> enemies = new List<Enemy>(); // list of the spawned enemies<br>
+static Action<Enemy, bool> Remove; // the gui delegate to remove enemies<br>
+static int[] count = { 0, 0 }; // the number of units to spawn separated into two types<br>
+static string[] types = { "", "" }; // the two types of units to spawn<br>
+static event EventHandler<Enemy> DisplayWave; // gui event to spawn enemies<br>
 
 Spawn() // spawns an enemy <br>
+GenerateEnemy() // returns an enemy object and decrements the count<br>
+int[] DetermineWaveNumbers(int wave) // evaluates the count values based off the wave and returns an array with the count<br>
+string[] DetermineWave(int wave, int[] count) // evaluates the types values based off the wave and returns an array with the types<br>
 
 ## Map
 It contains the data for the map.
