@@ -21,16 +21,16 @@ Due Date: 12/06/19
 | Turrets Firing | Finished | Required | Alex |
 | Waves | Finished| Optional | Alex |
 | Enemies | Finished | Required | Kevin |
-| Scoring/High Scores | Finished(a few bugs to work out) | Required | Kevin | 
+| Scoring/High Scores | Finished | Required | Kevin | 
 | Difficulty lvls | Finished| Optional | Micah |
 | Adding GUI Elements | Finished| Optional | Micah | 
-| Sound Effects| Finished(very buggy) | Required| Micah |
+| Sound Effects| Finished | Required| Micah |
 
 Due Date: 12/09/19
 ## Release Candidate
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Polish Sound Effects | Started | Required| Micah |
+| Polish Sound Effects | Finished| Required| Micah |
 | Time Speed Up | Finished | Required | Alex |  
 | Tower Upgrades | Finished | Optional | Levi |
 | Turret Selection | Finished | Optional | Levi | 
@@ -40,7 +40,7 @@ Due Date: 12/09/19
 ## Bonus Goals
 | Feature | Status | Type | Team Member |
 |---|---|---|---|
-| Special Abilities | Not Started | Optional | Alex/Micah |
+| Special Abilities | Incomplete | Optional | Alex/Micah |
 
 ## Key Responsibilities
 | Team Member | Key Responsibility |
@@ -48,4 +48,4 @@ Due Date: 12/09/19
 | Kevin | Auxiliary Screens | 
 | Levi | Game Serialization |
 | Alex | Game Play |
-| Micah | Game Play/Auxiliary Screens |
+| Micah | Sound Effects/Auxiliary Screens |
