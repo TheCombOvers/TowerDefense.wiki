@@ -25,8 +25,7 @@ The generic example and a regular example is as follows:
 Relevant source code files:
 
 * [Unit Tests](https://github.com/TheCombOvers/TowerDefense/blob/master/TowerDefenseGUI/Model%20Files/TestModel.cs)
-* [Game Model with Load/Save](https://github.com/TheCombOvers/TowerDefense/blob/master/TowerDefenseGUI/Model%20Files/GAme.cs)
-* [One of Two Interfaces for serialize and deserialize](https://github.com/TheCombOvers/TowerDefense/blob/master/TowerDefenseGUI/Model%20Files/Turret.cs)
+* [Game Model with Load/Save and Interfaces for serialize and deserialize](https://github.com/TheCombOvers/TowerDefense/blob/master/TowerDefenseGUI/Model%20Files/GAme.cs)
  
 
 	
