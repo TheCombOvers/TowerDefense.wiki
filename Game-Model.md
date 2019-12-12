@@ -118,39 +118,42 @@ Attack(List<Enemy> enemies) // takes a list of enemy objects, checks to see if a
 List<Enemy> DetectEnemies(List<Enemy> enemies) // calculates the distance between the turret and the enemies. if the enemy is within range, then it adds the enemy to a list and returns the list. <br>
 
 ## Enemy
-Abstract Parent class that contains the core methods and variables for the enemies. //  <br>
-Image image; //  <br>
-int rewardMoney; //  <br>
-int rewardScore; //  <br>
-double health; //  <br>
-double speed; //  <br>
-string type; //  <br>
-double pathProgress; //  <br>
-double posX; //  <br>
-double posY; //  <br>
-double updatePosRate; //  <br>
+Abstract Parent class that contains the core methods and variables for the enemies.  <br>
+int rewardMoney; // amount of money given upon death <br>
+int rewardScore; // amount of score given upon death <br>
+double health; // the health of the enemy<br>
+double speed; // the speed of the enemy<br>
+int stunned; // the stun value on the enemy. defaults to 0<br>
+string type; // the type of enemy<br>
+int pathProgress; // the position within the map path<br>
+double posX; // the x position of the enemy<br>
+double posY; // the y position of the enemy<br>
+int imageID; // the reference used to determine what image file to use<br>
+int imageIndex; // the reference for the gui enemy list<br>
+static event EventHandler<int> RotateEnemy; // gui event to rotate the enemy<br>
 
-abstract Initialize() // sets the values of the enemy <br>
-UpdatePos() //  <br>
-CheckCoords(List<int[]> path) //  <br>
-TakeDamage(double amt) //  <br>
+UpdatePos() // changes the x or y position of the enemy based off the CheckCoords direction. doesn't move if stun value is > 0.  <br>
+CheckCoords(List<int[]> path) // checks the enemy position compared to the given map path. tells the updatePos whether to modify the x or y coord of the enemy. when the enemy position is close to the path change, it sets the speed to + or - and returns a string that says x or y. For example, if speed is negative and it returns 'x', then the sprite will move to the left. Calls game takelife method and spawner remove method if the enemy gets to the end of the path. returns a point on the path.  <br>
+TakeDamage(double amt) // decrements enemy health by an amount  <br>
 
 ## Aircraft
 An Enemy subclass for "air" units. These, when spawned, follow the overall path direction and move across or down the screen. It can be "basic" or "advanced".
   <br>
-Initialize() // sets the values of the enemy
+static Aircraft MakeAircraft(string type) // receives a string and returns a default aircraft object based off the string <br>
 
 ## Boss
 An Enemy subclass for "boss" units. It can be of type "air" or "ground" and follow the path accordingly.
   <br>
-Initialize() // sets the values of the enemy
+static Boss MakeBoss(string type) // receives a string and returns a default boss object based off the string <br>
+
 
 ## Infantry
 An Enemy subclass for "ground" units. These, when spawned, follow the path and move along the map. It can be "basic" or "advanced".
   <br>
-Initialize() // sets the values of the enemy
+static Infantry MakeInfantry(string type) // receives a string and returns a default infantry object based off the string <br>
+
 
 ## Vehicle
 An Enemy subclass for "ground" units. These, when spawned, follow the path and move along the map. It can be "basic" or "advanced".
   <br>
-Initialize() // sets the values of the enemy
+static Vehicle MakeVehicle(string type) // receives a string and returns a default vehicle object based off the string <br>
