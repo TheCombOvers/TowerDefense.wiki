@@ -99,15 +99,15 @@ This unit has 400 health and awards $200 upon death. "Air" unit. Moves 1.25 pixe
 
 ## Sound Effects and Background music
 
-MachineGunSound.wav - http://soundbible.com - Public Domain (With attribution)
-FlakSound.wav - http://soundbible.com - Public Domain (With attribution)
-MortarSound.wav - http://soundbible.com - Public Domain (With attribution)
-TeslaSound.wav - http://soundbible.com - Public Domain (With attribution)
-LaserSound.wav - http://soundbible.com - Public Domain (With attribution)
-StunSound.wav - http://soundbible.com - Public Domain (With attribution)
-ShotgunSound.wav - http://soundbible.com - Public Domain (With attribution)
-ClipSound.wav - http://soundbible.com - Public Domain (With attribution)
-
-bensound-evolution.wav - Main menu music - from bensound.com
-Actionable.wav - Difficulty menu music - from bensound.com
-bensound-epic.wav - Gameplay music - from bensound.com
+MachineGunSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
+FlakSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
+MortarSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
+TeslaSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
+LaserSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
+StunSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
+ShotgunSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
+ClipSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
+<br>
+bensound-evolution.wav - Main menu music - from bensound.com<br>
+Actionable.wav - Difficulty menu music - from bensound.com<br>
+bensound-epic.wav - Gameplay music - from bensound.com<br>
