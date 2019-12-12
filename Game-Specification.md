@@ -99,3 +99,15 @@ This unit has 400 health and awards $200 upon death. "Air" unit. Moves 1.25 pixe
 
 ## Sound Effects and Background music
 
+MachineGunSound.wav - http://soundbible.com - Public Domain (With attribution)
+FlakSound.wav - http://soundbible.com - Public Domain (With attribution)
+MortarSound.wav - http://soundbible.com - Public Domain (With attribution)
+TeslaSound.wav - http://soundbible.com - Public Domain (With attribution)
+LaserSound.wav - http://soundbible.com - Public Domain (With attribution)
+StunSound.wav - http://soundbible.com - Public Domain (With attribution)
+ShotgunSound.wav - http://soundbible.com - Public Domain (With attribution)
+ClipSound.wav - http://soundbible.com - Public Domain (With attribution)
+
+bensound-evolution.wav - Main menu music - from bensound.com
+Actionable.wav - Difficulty menu music - from bensound.com
+bensound-epic.wav - Gameplay music - from bensound.com
