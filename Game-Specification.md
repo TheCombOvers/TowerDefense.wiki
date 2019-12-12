@@ -108,6 +108,6 @@ StunSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
 ShotgunSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
 ClipSound.wav - http://soundbible.com - Public Domain (With attribution)<br>
 <br>
-bensound-evolution.wav - Main menu music - from bensound.com<br>
-Actionable.wav - Difficulty menu music - from bensound.com<br>
-bensound-epic.wav - Gameplay music - from bensound.com<br>
+bensound-evolution.wav - Main menu music - from www.bensound.com<br>
+Actionable.wav - Difficulty menu music - from www.bensound.com<br>
+bensound-epic.wav - Gameplay music - from www.bensound.com<br>
