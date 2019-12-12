@@ -4,22 +4,26 @@
 
 ## Game
 Overseer of the game model. It holds the key variables and methods that are essential to the game. <br>
-int waveTotal; // number of waves required to win the game <br>
-int currentWave; // wave player is currently on <br>
-bool isWaveOver; // indicates if a wave has been disabled <br>
-int waveProgress; // number of enemies left in the wave <br>
-int money; // amount of money player has <br>
-int score; // points awarded to player <br>
-Map map; // the map that the player selected from the menu screen <br>
-Timer gameTimer; // all the timers in the model <br>
-List<Turret> currentTurrets; // list of turrets currently on the screen <br>
-Timer nextWaveTimer; // timer to start the next wave <br>
-Spawner spawner; // a class that spawns enemies <br>
+int difficulty; // number of waves required to win the game
+int currentWave; // the wave the player is currently on. used for game gui.
+bool isWaveOver; // boolean to see if the wave is finished
+static bool cheatMode; // boolean to determine if the player loses lives and starting money amount
+int waveProgress; // the wave the player is on. used for game logic.
+static int money; // player's money
+int score; // player's score
+static int lives; // player's lives
+bool gameOver; // boolean to determine if game is over.
+static Map map; // Map object used to determine the gui map and virtual path
+List<Turret> currentTurrets = new List<Turret>(); // list of turrets  currently on the screen
+List<Enemy> currentEnemies = new List<Enemy>();  // list of enemies currently on the field
+Spawner spawner; // spawner object used to create enemy instances.
+Action<Enemy> addEnemy; // delegate used by spawner to add an enemy virtually and to gui
+Action<Enemy, bool> removeEnemy; // delegate used by spawner to remove an enemy virtually and from gui
  <br>
 LoadGame() // loads the game to the saved state <br>
-NewGame() // creates a new game <br>
+UpdateModel() // updates all the turrets and enemies <br>
+TakeLife() // decrements lives <br>
 NextWave() // tells the spawner to spawn the next wave <br>
-Pause() // stops all timers running in the game <br>
 SaveGame() // saves the state of the game <br>
 
 ## Spawner
